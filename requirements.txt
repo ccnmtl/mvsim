@@ -36,7 +36,7 @@ logilab-common==2.1.0
 lazy-object-proxy==1.13.0
 wrapt==2.5.0
 
-astroid==4.3.0
+astroid==4.4.0
 
 pylint==4.1.1
 
