@@ -68,7 +68,7 @@ six==1.17.0
 python-dateutil==4.0.0
 gunicorn==27.0.1
 pyasn1==0.6.5
-pyOpenSSL==26.4.0
+pyOpenSSL==26.5.1
 ndg-httpsclient==0.5.1
 contextlib2==21.6.0
 
